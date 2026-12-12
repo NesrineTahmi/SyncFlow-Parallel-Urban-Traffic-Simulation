@@ -1,0 +1,5 @@
+bin/
+*.o
+*.out
+results/*.csv
+.DS_Store
