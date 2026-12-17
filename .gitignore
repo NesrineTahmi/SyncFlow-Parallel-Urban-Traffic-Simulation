@@ -3,3 +3,5 @@ bin/
 *.out
 results/*.csv
 .DS_Store
+
+traffic_sim
