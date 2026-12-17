@@ -1,247 +1,247 @@
 === Comprehensive Parallel Traffic Benchmark ===
-Date: Thu Dec 17 03:45:08 AM CET 2026
+Date: Thu Dec 17 05:29:29 AM CET 2026
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 1 | Scenario: uniform | Seed: 42
-[SEQ] Time:   174.60 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
+[SEQ] Time:   173.07 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 2 | Scenario: uniform | Seed: 42
-[SEQ] Time:   182.48 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
-[PAR] Time:   103.62 ms | BarrierAvg:  13.95 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=2)
-Speedup: 1.76x | Determinism: PASS (exact match)
+[SEQ] Time:   172.37 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
+[PAR] Time:   104.83 ms | BarrierAvg:  16.23 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=2)
+Speedup: 1.64x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 4 | Scenario: uniform | Seed: 42
-[SEQ] Time:   179.60 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
-[PAR] Time:    63.76 ms | BarrierAvg:  14.90 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=4)
-Speedup: 2.82x | Determinism: PASS (exact match)
+[SEQ] Time:   180.64 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
+[PAR] Time:    62.64 ms | BarrierAvg:  12.51 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=4)
+Speedup: 2.88x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 6 | Scenario: uniform | Seed: 42
-[SEQ] Time:   175.78 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
-[PAR] Time:    56.08 ms | BarrierAvg:  19.77 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=6)
-Speedup: 3.13x | Determinism: PASS (exact match)
+[SEQ] Time:   177.43 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
+[PAR] Time:    68.80 ms | BarrierAvg:  29.76 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=6)
+Speedup: 2.58x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   171.24 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
-[PAR] Time:    62.97 ms | BarrierAvg:  27.99 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=8)
-Speedup: 2.72x | Determinism: PASS (exact match)
+[SEQ] Time:   180.68 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
+[PAR] Time:    53.80 ms | BarrierAvg:  19.82 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=8)
+Speedup: 3.36x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 16 | Scenario: uniform | Seed: 42
-[SEQ] Time:   184.93 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
-[PAR] Time:    67.61 ms | BarrierAvg:  43.12 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=16)
-Speedup: 2.74x | Determinism: PASS (exact match)
+[SEQ] Time:   174.42 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d
+[PAR] Time:    59.90 ms | BarrierAvg:  38.04 ms | AvgQueue: 4.0323 | Checksum: 0x4a648d1b89a6951d (T=16)
+Speedup: 2.91x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 1 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   184.80 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
+[SEQ] Time:   180.03 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
 
 === Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 2 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   185.99 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
-[PAR] Time:    98.00 ms | BarrierAvg:   9.17 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=2)
-Speedup: 1.90x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 4 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   190.12 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
-[PAR] Time:    75.61 ms | BarrierAvg:  26.03 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=4)
-Speedup: 2.51x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 6 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   181.06 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
-[PAR] Time:    69.15 ms | BarrierAvg:  31.40 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=6)
-Speedup: 2.62x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   180.14 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
-[PAR] Time:    67.22 ms | BarrierAvg:  34.34 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=8)
-Speedup: 2.68x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 16 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   176.31 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
-[PAR] Time:    89.84 ms | BarrierAvg:  59.62 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=16)
-Speedup: 1.96x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 16x16 | Vehicles: 4096 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:    33.63 ms | AvgQueue: 4.2667 | Checksum: 0xfdc954ccc55b993f
-[PAR] Time:    17.92 ms | BarrierAvg:  10.20 ms | AvgQueue: 4.2667 | Checksum: 0xfdc954ccc55b993f (T=8)
-Speedup: 1.88x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16384 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   147.01 ms | AvgQueue: 4.1290 | Checksum: 0xd4ba0700f9a52bb5
-[PAR] Time:    42.09 ms | BarrierAvg:  18.01 ms | AvgQueue: 4.1290 | Checksum: 0xd4ba0700f9a52bb5 (T=8)
-Speedup: 3.49x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 48x48 | Vehicles: 36864 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   327.89 ms | AvgQueue: 4.0851 | Checksum: 0xc4a862d4eaf1c966
-[PAR] Time:    95.49 ms | BarrierAvg:  30.29 ms | AvgQueue: 4.0851 | Checksum: 0xc4a862d4eaf1c966 (T=8)
-Speedup: 3.43x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 64x64 | Vehicles: 65536 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   638.94 ms | AvgQueue: 4.0635 | Checksum: 0x1feb9ba267e2ee89
-[PAR] Time:   193.47 ms | BarrierAvg:  72.30 ms | AvgQueue: 4.0635 | Checksum: 0x1feb9ba267e2ee89 (T=8)
-Speedup: 3.30x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 16x16 | Vehicles: 4096 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:    34.82 ms | AvgQueue: 4.2667 | Checksum: 0x9e899c4579274982
-[PAR] Time:    19.38 ms | BarrierAvg:  12.17 ms | AvgQueue: 4.2667 | Checksum: 0x9e899c4579274982 (T=8)
-Speedup: 1.80x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16384 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   147.69 ms | AvgQueue: 4.1290 | Checksum: 0x7529647204422db0
-[PAR] Time:    66.92 ms | BarrierAvg:  37.05 ms | AvgQueue: 4.1290 | Checksum: 0x7529647204422db0 (T=8)
-Speedup: 2.21x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 48x48 | Vehicles: 36864 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   341.29 ms | AvgQueue: 4.0851 | Checksum: 0xd89d73b51fe03730
-[PAR] Time:   133.78 ms | BarrierAvg:  70.81 ms | AvgQueue: 4.0851 | Checksum: 0xd89d73b51fe03730 (T=8)
-Speedup: 2.55x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 64x64 | Vehicles: 65536 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   597.75 ms | AvgQueue: 4.0635 | Checksum: 0x15907ea20a664cc1
-[PAR] Time:   204.97 ms | BarrierAvg:  97.23 ms | AvgQueue: 4.0635 | Checksum: 0x15907ea20a664cc1 (T=8)
-Speedup: 2.92x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 4000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:    51.20 ms | AvgQueue: 1.0081 | Checksum: 0x076eac87afec2187
-[PAR] Time:    21.64 ms | BarrierAvg:  10.61 ms | AvgQueue: 1.0081 | Checksum: 0x076eac87afec2187 (T=8)
-Speedup: 2.37x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 8000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:    83.29 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078
-[PAR] Time:    27.55 ms | BarrierAvg:  10.59 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078 (T=8)
-Speedup: 3.02x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   140.53 ms | AvgQueue: 4.0323 | Checksum: 0xc68811c2d1986b2f
-[PAR] Time:    42.17 ms | BarrierAvg:  16.90 ms | AvgQueue: 4.0323 | Checksum: 0xc68811c2d1986b2f (T=8)
-Speedup: 3.33x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 32000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   255.28 ms | AvgQueue: 8.0645 | Checksum: 0x5573c2b941ba8771
-[PAR] Time:    69.77 ms | BarrierAvg:  27.03 ms | AvgQueue: 8.0645 | Checksum: 0x5573c2b941ba8771 (T=8)
-Speedup: 3.66x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 48000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   365.30 ms | AvgQueue: 12.0968 | Checksum: 0xf9ca134fb0a5e6a9
-[PAR] Time:    94.41 ms | BarrierAvg:  34.27 ms | AvgQueue: 12.0968 | Checksum: 0xf9ca134fb0a5e6a9 (T=8)
-Speedup: 3.87x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 64000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   489.58 ms | AvgQueue: 16.1290 | Checksum: 0x1a03ba06f3ee92f4
-[PAR] Time:   116.76 ms | BarrierAvg:  35.18 ms | AvgQueue: 16.1290 | Checksum: 0x1a03ba06f3ee92f4 (T=8)
-Speedup: 4.19x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 4000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:    55.84 ms | AvgQueue: 1.0081 | Checksum: 0xea52fa200fa0f347
-[PAR] Time:    27.88 ms | BarrierAvg:  16.69 ms | AvgQueue: 1.0081 | Checksum: 0xea52fa200fa0f347 (T=8)
-Speedup: 2.00x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 8000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:    88.06 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7
-[PAR] Time:    33.92 ms | BarrierAvg:  18.47 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7 (T=8)
-Speedup: 2.60x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 16000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   143.70 ms | AvgQueue: 4.0323 | Checksum: 0x5421df71923e71ad
-[PAR] Time:    50.89 ms | BarrierAvg:  27.02 ms | AvgQueue: 4.0323 | Checksum: 0x5421df71923e71ad (T=8)
-Speedup: 2.82x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 32000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   255.02 ms | AvgQueue: 8.0645 | Checksum: 0xb4f13e1490a67417
-[PAR] Time:    97.54 ms | BarrierAvg:  51.29 ms | AvgQueue: 8.0645 | Checksum: 0xb4f13e1490a67417 (T=8)
-Speedup: 2.61x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 48000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   370.03 ms | AvgQueue: 12.0968 | Checksum: 0x92f9cf3086c62db7
-[PAR] Time:   113.07 ms | BarrierAvg:  48.43 ms | AvgQueue: 12.0968 | Checksum: 0xef2e680aecfd1d58 (T=8)
-Speedup: 3.27x | Determinism: FAIL (mismatch!)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 64000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   488.97 ms | AvgQueue: 16.1290 | Checksum: 0x8476f61e99793544
-[PAR] Time:   141.98 ms | BarrierAvg:  61.67 ms | AvgQueue: 16.1290 | Checksum: 0x3f72a60c524558ca (T=8)
-Speedup: 3.44x | Determinism: FAIL (mismatch!)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 16x16 | Vehicles: 2000 | Steps: 400 | Threads: 1 | Scenario: uniform | Seed: 42
-[SEQ] Time:    20.33 ms | AvgQueue: 2.0833 | Checksum: 0x44d3c99ff7715f03
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 22x22 | Vehicles: 4000 | Steps: 400 | Threads: 2 | Scenario: uniform | Seed: 42
-[SEQ] Time:    38.56 ms | AvgQueue: 2.1645 | Checksum: 0x5632f316c3799601
-[PAR] Time:    26.16 ms | BarrierAvg:   4.47 ms | AvgQueue: 2.1645 | Checksum: 0x5632f316c3799601 (T=2)
-Speedup: 1.47x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 32x32 | Vehicles: 8000 | Steps: 400 | Threads: 4 | Scenario: uniform | Seed: 42
-[SEQ] Time:    84.22 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078
-[PAR] Time:    34.33 ms | BarrierAvg:   9.75 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078 (T=4)
-Speedup: 2.45x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 45x45 | Vehicles: 16000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
-[SEQ] Time:   179.49 ms | AvgQueue: 2.0202 | Checksum: 0xa9bc897cfb5af9f4
-[PAR] Time:    48.29 ms | BarrierAvg:  20.30 ms | AvgQueue: 2.0202 | Checksum: 0xa9bc897cfb5af9f4 (T=8)
-Speedup: 3.72x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 64x64 | Vehicles: 32000 | Steps: 400 | Threads: 16 | Scenario: uniform | Seed: 42
-[SEQ] Time:   373.96 ms | AvgQueue: 1.9841 | Checksum: 0x57fda18f52e5a1d3
-[PAR] Time:   100.81 ms | BarrierAvg:  52.79 ms | AvgQueue: 1.9841 | Checksum: 0x57fda18f52e5a1d3 (T=16)
-Speedup: 3.71x | Determinism: PASS (exact match)
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 16x16 | Vehicles: 2000 | Steps: 400 | Threads: 1 | Scenario: hotspot | Seed: 42
-[SEQ] Time:    20.74 ms | AvgQueue: 2.0833 | Checksum: 0x7fbdab24ee670d54
-
-=== Parallel Urban Traffic Simulator ===
-Grid: 22x22 | Vehicles: 4000 | Steps: 400 | Threads: 2 | Scenario: hotspot | Seed: 42
-[SEQ] Time:    38.54 ms | AvgQueue: 2.1645 | Checksum: 0x5d70f0dca09af9f3
-[PAR] Time:    22.67 ms | BarrierAvg:   2.41 ms | AvgQueue: 2.1645 | Checksum: 0x5d70f0dca09af9f3 (T=2)
+[SEQ] Time:   175.89 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
+[PAR] Time:   103.41 ms | BarrierAvg:  12.48 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=2)
 Speedup: 1.70x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 4 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   180.76 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
+[PAR] Time:    74.91 ms | BarrierAvg:  25.39 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=4)
+Speedup: 2.41x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 6 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   182.87 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
+[PAR] Time:    66.43 ms | BarrierAvg:  29.07 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=6)
+Speedup: 2.75x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   180.39 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
+[PAR] Time:    64.10 ms | BarrierAvg:  32.85 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=8)
+Speedup: 2.81x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16000 | Steps: 500 | Threads: 16 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   186.64 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3
+[PAR] Time:    99.42 ms | BarrierAvg:  63.88 ms | AvgQueue: 4.0323 | Checksum: 0x0072cc72a469fbd3 (T=16)
+Speedup: 1.88x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 16x16 | Vehicles: 4096 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:    35.68 ms | AvgQueue: 4.2667 | Checksum: 0xfdc954ccc55b993f
+[PAR] Time:    15.40 ms | BarrierAvg:   8.70 ms | AvgQueue: 4.2667 | Checksum: 0xfdc954ccc55b993f (T=8)
+Speedup: 2.32x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16384 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   148.28 ms | AvgQueue: 4.1290 | Checksum: 0xd4ba0700f9a52bb5
+[PAR] Time:    43.51 ms | BarrierAvg:  18.08 ms | AvgQueue: 4.1290 | Checksum: 0xd4ba0700f9a52bb5 (T=8)
+Speedup: 3.41x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 48x48 | Vehicles: 36864 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   334.76 ms | AvgQueue: 4.0851 | Checksum: 0xc4a862d4eaf1c966
+[PAR] Time:    86.31 ms | BarrierAvg:  31.41 ms | AvgQueue: 4.0851 | Checksum: 0xc4a862d4eaf1c966 (T=8)
+Speedup: 3.88x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 64x64 | Vehicles: 65536 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   586.41 ms | AvgQueue: 4.0635 | Checksum: 0x1feb9ba267e2ee89
+[PAR] Time:   165.62 ms | BarrierAvg:  64.99 ms | AvgQueue: 4.0635 | Checksum: 0x1feb9ba267e2ee89 (T=8)
+Speedup: 3.54x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 16x16 | Vehicles: 4096 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:    38.32 ms | AvgQueue: 4.2667 | Checksum: 0x9e899c4579274982
+[PAR] Time:    19.37 ms | BarrierAvg:  12.29 ms | AvgQueue: 4.2667 | Checksum: 0x9e899c4579274982 (T=8)
+Speedup: 1.98x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16384 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   147.96 ms | AvgQueue: 4.1290 | Checksum: 0x7529647204422db0
+[PAR] Time:    50.98 ms | BarrierAvg:  25.82 ms | AvgQueue: 4.1290 | Checksum: 0x7529647204422db0 (T=8)
+Speedup: 2.90x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 48x48 | Vehicles: 36864 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   335.17 ms | AvgQueue: 4.0851 | Checksum: 0xd89d73b51fe03730
+[PAR] Time:    88.81 ms | BarrierAvg:  36.78 ms | AvgQueue: 4.0851 | Checksum: 0xd89d73b51fe03730 (T=8)
+Speedup: 3.77x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 64x64 | Vehicles: 65536 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   604.44 ms | AvgQueue: 4.0635 | Checksum: 0x15907ea20a664cc1
+[PAR] Time:   214.95 ms | BarrierAvg: 107.43 ms | AvgQueue: 4.0635 | Checksum: 0x15907ea20a664cc1 (T=8)
+Speedup: 2.81x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 4000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:    54.87 ms | AvgQueue: 1.0081 | Checksum: 0x076eac87afec2187
+[PAR] Time:    24.74 ms | BarrierAvg:  13.70 ms | AvgQueue: 1.0081 | Checksum: 0x076eac87afec2187 (T=8)
+Speedup: 2.22x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 8000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:    88.54 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078
+[PAR] Time:    30.70 ms | BarrierAvg:  15.63 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078 (T=8)
+Speedup: 2.88x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   142.52 ms | AvgQueue: 4.0323 | Checksum: 0xc68811c2d1986b2f
+[PAR] Time:    44.04 ms | BarrierAvg:  17.70 ms | AvgQueue: 4.0323 | Checksum: 0xc68811c2d1986b2f (T=8)
+Speedup: 3.24x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 32000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   250.15 ms | AvgQueue: 8.0645 | Checksum: 0x5573c2b941ba8771
+[PAR] Time:    68.50 ms | BarrierAvg:  25.78 ms | AvgQueue: 8.0645 | Checksum: 0x5573c2b941ba8771 (T=8)
+Speedup: 3.65x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 48000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   367.10 ms | AvgQueue: 12.0968 | Checksum: 0xf9ca134fb0a5e6a9
+[PAR] Time:    96.74 ms | BarrierAvg:  31.87 ms | AvgQueue: 12.0968 | Checksum: 0xf9ca134fb0a5e6a9 (T=8)
+Speedup: 3.79x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 64000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   500.62 ms | AvgQueue: 16.1290 | Checksum: 0x1a03ba06f3ee92f4
+[PAR] Time:   127.43 ms | BarrierAvg:  44.27 ms | AvgQueue: 16.1290 | Checksum: 0x1a03ba06f3ee92f4 (T=8)
+Speedup: 3.93x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 4000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:    55.11 ms | AvgQueue: 1.0081 | Checksum: 0xea52fa200fa0f347
+[PAR] Time:    27.39 ms | BarrierAvg:  16.03 ms | AvgQueue: 1.0081 | Checksum: 0xea52fa200fa0f347 (T=8)
+Speedup: 2.01x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 8000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:    89.57 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7
+[PAR] Time:    30.71 ms | BarrierAvg:  15.19 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7 (T=8)
+Speedup: 2.92x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 16000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   148.11 ms | AvgQueue: 4.0323 | Checksum: 0x5421df71923e71ad
+[PAR] Time:    48.66 ms | BarrierAvg:  24.30 ms | AvgQueue: 4.0323 | Checksum: 0x5421df71923e71ad (T=8)
+Speedup: 3.04x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 32000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   264.62 ms | AvgQueue: 8.0645 | Checksum: 0xb4f13e1490a67417
+[PAR] Time:    88.30 ms | BarrierAvg:  41.84 ms | AvgQueue: 8.0645 | Checksum: 0xb4f13e1490a67417 (T=8)
+Speedup: 3.00x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 48000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   391.17 ms | AvgQueue: 12.0968 | Checksum: 0x92f9cf3086c62db7
+[PAR] Time:   130.69 ms | BarrierAvg:  62.37 ms | AvgQueue: 12.0968 | Checksum: 0xef2e680aecfd1d58 (T=8)
+Speedup: 2.99x | Determinism: FAIL (mismatch!)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 64000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
+[SEQ] Time:   491.36 ms | AvgQueue: 16.1290 | Checksum: 0x8476f61e99793544
+[PAR] Time:   134.82 ms | BarrierAvg:  52.32 ms | AvgQueue: 16.1290 | Checksum: 0x3f72a60c524558ca (T=8)
+Speedup: 3.64x | Determinism: FAIL (mismatch!)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 16x16 | Vehicles: 2000 | Steps: 400 | Threads: 1 | Scenario: uniform | Seed: 42
+[SEQ] Time:    21.04 ms | AvgQueue: 2.0833 | Checksum: 0x44d3c99ff7715f03
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 22x22 | Vehicles: 4000 | Steps: 400 | Threads: 2 | Scenario: uniform | Seed: 42
+[SEQ] Time:    45.80 ms | AvgQueue: 2.1645 | Checksum: 0x5632f316c3799601
+[PAR] Time:    32.44 ms | BarrierAvg:   7.21 ms | AvgQueue: 2.1645 | Checksum: 0x5632f316c3799601 (T=2)
+Speedup: 1.41x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 32x32 | Vehicles: 8000 | Steps: 400 | Threads: 4 | Scenario: uniform | Seed: 42
+[SEQ] Time:    89.64 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078
+[PAR] Time:    42.12 ms | BarrierAvg:  12.12 ms | AvgQueue: 2.0161 | Checksum: 0xd4e87d67d5e42078 (T=4)
+Speedup: 2.13x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 45x45 | Vehicles: 16000 | Steps: 400 | Threads: 8 | Scenario: uniform | Seed: 42
+[SEQ] Time:   188.08 ms | AvgQueue: 2.0202 | Checksum: 0xa9bc897cfb5af9f4
+[PAR] Time:    50.36 ms | BarrierAvg:  19.52 ms | AvgQueue: 2.0202 | Checksum: 0xa9bc897cfb5af9f4 (T=8)
+Speedup: 3.73x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 64x64 | Vehicles: 32000 | Steps: 400 | Threads: 16 | Scenario: uniform | Seed: 42
+[SEQ] Time:   375.42 ms | AvgQueue: 1.9841 | Checksum: 0x57fda18f52e5a1d3
+[PAR] Time:    93.69 ms | BarrierAvg:  48.97 ms | AvgQueue: 1.9841 | Checksum: 0x57fda18f52e5a1d3 (T=16)
+Speedup: 4.01x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 16x16 | Vehicles: 2000 | Steps: 400 | Threads: 1 | Scenario: hotspot | Seed: 42
+[SEQ] Time:    23.01 ms | AvgQueue: 2.0833 | Checksum: 0x7fbdab24ee670d54
+
+=== Parallel Urban Traffic Simulator ===
+Grid: 22x22 | Vehicles: 4000 | Steps: 400 | Threads: 2 | Scenario: hotspot | Seed: 42
+[SEQ] Time:    41.02 ms | AvgQueue: 2.1645 | Checksum: 0x5d70f0dca09af9f3
+[PAR] Time:    29.33 ms | BarrierAvg:   5.35 ms | AvgQueue: 2.1645 | Checksum: 0x5d70f0dca09af9f3 (T=2)
+Speedup: 1.40x | Determinism: PASS (exact match)
+
+=== Parallel Urban Traffic Simulator ===
 Grid: 32x32 | Vehicles: 8000 | Steps: 400 | Threads: 4 | Scenario: hotspot | Seed: 42
-[SEQ] Time:    88.16 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7
-[PAR] Time:    46.15 ms | BarrierAvg:  17.68 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7 (T=4)
-Speedup: 1.91x | Determinism: PASS (exact match)
+[SEQ] Time:    87.29 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7
+[PAR] Time:    42.51 ms | BarrierAvg:  17.65 ms | AvgQueue: 2.0161 | Checksum: 0x1d3d6f3fb03e4ae7 (T=4)
+Speedup: 2.05x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
 Grid: 45x45 | Vehicles: 16000 | Steps: 400 | Threads: 8 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   178.01 ms | AvgQueue: 2.0202 | Checksum: 0x3e273cea440ac4fe
-[PAR] Time:    64.19 ms | BarrierAvg:  32.28 ms | AvgQueue: 2.0202 | Checksum: 0x3e273cea440ac4fe (T=8)
-Speedup: 2.77x | Determinism: PASS (exact match)
+[SEQ] Time:   185.21 ms | AvgQueue: 2.0202 | Checksum: 0x3e273cea440ac4fe
+[PAR] Time:    62.36 ms | BarrierAvg:  31.72 ms | AvgQueue: 2.0202 | Checksum: 0x3e273cea440ac4fe (T=8)
+Speedup: 2.97x | Determinism: PASS (exact match)
 
 === Parallel Urban Traffic Simulator ===
 Grid: 64x64 | Vehicles: 32000 | Steps: 400 | Threads: 16 | Scenario: hotspot | Seed: 42
-[SEQ] Time:   360.64 ms | AvgQueue: 1.9841 | Checksum: 0xb056d27ae62c2fc3
-[PAR] Time:   138.47 ms | BarrierAvg:  80.15 ms | AvgQueue: 1.9841 | Checksum: 0xb056d27ae62c2fc3 (T=16)
-Speedup: 2.60x | Determinism: PASS (exact match)
+[SEQ] Time:   375.44 ms | AvgQueue: 1.9841 | Checksum: 0xb056d27ae62c2fc3
+[PAR] Time:   131.82 ms | BarrierAvg:  75.84 ms | AvgQueue: 1.9841 | Checksum: 0xb056d27ae62c2fc3 (T=16)
+Speedup: 2.85x | Determinism: PASS (exact match)
 
