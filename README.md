@@ -58,8 +58,7 @@ Parallel-Urban-Traffic-Simulation/
 │   ├── benchmark.sh           # Automated scaling benchmark suite
 │   ├── plot.py                # Generates performance plots from results/bench.csv
 │   └── animate_traffic.py     # Interactive 2D Pygame visualizer & RL inspector
-├── results/                   # Generated CSV traces, benchmark data, and plots
-└── report/                    # Technical report (PDF)
+└── results/                   # Generated CSV traces, benchmark data, and plots
 ```
 
 ---
